@@ -28,8 +28,8 @@ Source: [Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 - The model catches about 79% of customers who actually churn.
 - Among the 10% of customers ranked riskiest, **75% actually churned**, compared with 27% overall.
 
-![Churn by contract](contract)
-![Top churn drivers](importance)
+![Churn by contract](contract.png)
+![Top churn drivers](importance.png)
 
 ## Key insights
 - Month-to-month customers churn at about 43%, compared with about 3% on two-year contracts.

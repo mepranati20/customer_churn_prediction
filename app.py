@@ -22,7 +22,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-DATA_PATH = Path(__file__).parent / "WA_Fn-UseC_-Telco-Customer-Churn.csv"
+DATA_PATH = next(Path(__file__).parent.glob("*.csv"))
 
 st.set_page_config(page_title="Customer Churn Predictor", page_icon="📉", layout="wide")
 

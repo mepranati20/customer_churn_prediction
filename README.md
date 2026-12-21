@@ -52,7 +52,9 @@ Source: [Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 Python, pandas, scikit-learn, matplotlib, seaborn
 
 ## How to run
-Open `Customer_Churn_Prediction.ipynb` in Google Colab and run all cells. The dataset downloads automatically.
+Click the badge below to open the notebook in Google Colab, then choose **Runtime → Run all**. The dataset downloads automatically.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/https://github.com/mepranati20/customer-churn-prediction/blob/main/Customer_Churn_Prediction.ipynb)
 
 ## Author
 Your Name | [LinkedIn](https://www.linkedin.com/in/mepranatipatro20)
